@@ -1,5 +1,10 @@
 The more specialized equipment required, the better!
 
+## Tools for Construction
+
+The basic idea is to drill the two printing plates (1/4 inch acrylic) and into (but not through) the base. If you drill all plates at the same time things will align fairly well. I used a [Kreg Shelf Pin Kit](https://www.kregtool.com/store/c49/measuring-and-marking/p80/shelf-pin-jig-with-frac14-drill-bit/) to control depth and align holes with measurements scribed on the top layer.
+
+
 ## Tried and Liked
 
 ### Photopolymer Plates, Ink, and Tools
