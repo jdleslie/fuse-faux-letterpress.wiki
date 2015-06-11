@@ -182,7 +182,9 @@ things are going well, I can print about 3 pages per minute
 [Carl XHC-2100N]: http://www.carlmfg.com/xhc-2100n-extra-heavy-duty-2-hole-punch.html
 [Carl XHC-2300N]: http://www.carlmfg.com/xhc-2300n-extra-heavy-duty-two-hole-punch.html
 
-![foo](http://jdleslie.smugmug.com/Projects/Letterpress-with-Fiskars-Fuse/i-NZgT58k/0/L/2015-04-04%2020.22.15-L.jpg)
+<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" width="400" height="400" id="ssidx"><param name="movie" value="http://cdn.smugmug.com/ria/ShizamSlides-2015060301.swf" /><param name="flashVars" value="AlbumID=49884129&AlbumKey=Wf5jX6&transparent=true&bgColor=&borderThickness=&borderColor=&useInside=&endPoint=&mainHost=cdn.smugmug.com&VersionNos=2015060301&width=400&height=400&clickToImage=true&captions=true&showThumbs=false&autoStart=true&showButtons=true&pageStyle=white&randomStart=false&randomize=false&crossFadeSpeed=0" /><param name="wmode" value="transparent" /><param name="allowNetworking" value="all" /><param name="allowScriptAccess" value="always" /><embed src="http://cdn.smugmug.com/ria/ShizamSlides-2015060301.swf" flashVars="AlbumID=49884129&AlbumKey=Wf5jX6&transparent=true&bgColor=&borderThickness=&borderColor=&useInside=&endPoint=&mainHost=cdn.smugmug.com&VersionNos=2015060301&width=400&height=400&clickToImage=true&captions=true&showThumbs=false&autoStart=true&showButtons=true&pageStyle=white&randomStart=false&randomize=false&crossFadeSpeed=0" width="400" height="400" wmode="transparent" type="application/x-shockwave-flash" allowScriptAccess="always" allowNetworking="all" ></embed></object>
+
+[Gallery of photos at SmugMug](http://jdleslie.smugmug.com/Projects/FuseLetterpressWiki)
 
 [fuse_discontinued]: https://m.facebook.com/fiskars/photos/pb.79153121880.-2207520000.1420592119./10152456312696881/?type=1&source=54
 [fuse_amazon]: http://www.amazon.com/Fiskars-Creativity-System-Starter-100770-1001/dp/B008JYC2OQ
