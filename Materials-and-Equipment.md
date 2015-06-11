@@ -1,6 +1,7 @@
 The more specialized equipment required, the better!
 
 ## Tools for Construction
+![Building plates for press](http://jdleslie.smugmug.com/Projects/Letterpress-with-Fiskars-Fuse/i-p7PtMsS/0/L/2015-04-04%2009.40.05-L.jpg)
 
 The basic idea is to drill the two printing plates (1/4 inch acrylic) and into (but not through) the base. If you drill all plates at the same time things will align fairly well. I used a [Kreg Shelf Pin Kit](https://www.kregtool.com/store/c49/measuring-and-marking/p80/shelf-pin-jig-with-frac14-drill-bit/) to control depth and align holes with measurements scribed on the top layer.
 
