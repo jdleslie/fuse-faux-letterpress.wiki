@@ -182,6 +182,8 @@ things are going well, I can print about 3 pages per minute
 [Carl XHC-2100N]: http://www.carlmfg.com/xhc-2100n-extra-heavy-duty-2-hole-punch.html
 [Carl XHC-2300N]: http://www.carlmfg.com/xhc-2300n-extra-heavy-duty-two-hole-punch.html
 
+![foo](http://jdleslie.smugmug.com/Projects/Letterpress-with-Fiskars-Fuse/i-NZgT58k/0/L/2015-04-04%2020.22.15-L.jpg)
+
 [fuse_discontinued]: https://m.facebook.com/fiskars/photos/pb.79153121880.-2207520000.1420592119./10152456312696881/?type=1&source=54
 [fuse_amazon]: http://www.amazon.com/Fiskars-Creativity-System-Starter-100770-1001/dp/B008JYC2OQ
 [youtube_relief_fuse]: http://www.youtube.com/watch?v=Nuf5cGcNyyY
