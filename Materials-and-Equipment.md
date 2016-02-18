@@ -8,6 +8,19 @@ The basic idea is to drill the two printing plates and into (but not through) th
 A drill press is the correct tool for this job, but if you don't have one then the above approach is an alternative...
 
 
+### Plates
+
+| Length | Width | Thickness | Material | Source | Purpose |
+|-----------|---------|---------------|------------|------------|----|
+| 32" | 12" | 1/2" | acrylic (clear) | TAP Plastics ($54.67) | Base plate, could be made shorter, but too long is better than too short |
+| 14" | 12" | 3/8" | acrylic (clear) | TAP Plastics ($18.08 each) | Top plate (made two of them, which did not end up saving time as I'd hoped, as printing takes lots of time but setup comparatively less) |
+| 4" | 12" | 1/4" | acrylic (clear) | TAP Plastics ($2.90) | Outfeed rest for base plate, affixed with double sided tape |
+| 36" | n/a | 1/4" diameter | Delrin rod | TAP Plastics ($1.80) | Peg stock | 
+| 384mm | 384mm | 1.5mm | Delrin sheet | [Ponoko](http://ponoko.com) ($21.00) | Brayer support for inking (see [brayer-tools.svg](https://github.com/jdleslie/fuse-faux-letterpress/blob/master/brayer-tools.svg)) |
+| 24" | 12" | 1/4" | plate glass | Salvaged from a neighbor's plant stand on trash day | Brayer palette (mixing ink, inking plate, etc.)  | 
+
+Costs are circa April 2015
+
 ## Tried and Liked
 
 ### Photopolymer Plates, Ink, and Tools
