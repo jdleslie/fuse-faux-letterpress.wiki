@@ -3,7 +3,9 @@ The more specialized equipment required, the better!
 ## Tools for Construction
 ![Building plates for press](http://jdleslie.smugmug.com/Projects/Letterpress-with-Fiskars-Fuse/i-p7PtMsS/0/L/2015-04-04%2009.40.05-L.jpg)
 
-The basic idea is to drill the two printing plates (1/4 inch acrylic) and into (but not through) the base. If you drill all plates at the same time things will align fairly well. I used a [Kreg Shelf Pin Kit](https://www.kregtool.com/store/c49/measuring-and-marking/p80/shelf-pin-jig-with-frac14-drill-bit/) to control depth and align holes with measurements scribed on the top layer.
+The basic idea is to drill the two printing plates and into (but not through) the base. If you drill all plates at the same time things will align fairly well. I used a [Kreg Shelf Pin Kit](https://www.kregtool.com/store/c49/measuring-and-marking/p80/shelf-pin-jig-with-frac14-drill-bit/) to control depth and align holes with measurements scribed on the top layer.
+
+A drill press is the correct tool for this job, but if you don't have one then the above approach is an alternative...
 
 
 ## Tried and Liked
@@ -26,7 +28,7 @@ and [Universal Printing Black 22011][boxcar_black_ink]
  hole punched (e.g. envelopes)
 * **Ink Knife:** Good for digging wet ink out of the bottom of the can,
  spreading it on the glass for the brayer. Probably more important for presses
- with automatic inking systems. A putty or join compound knife works just as
+ with automatic inking systems. A putty or joint-compound knife works just as
  well for our purposes.
 
 ### Brayer
@@ -43,6 +45,7 @@ is much less stable in this position
 * Weight of brayer provides the right amount of pressure to transfer ink time
 printing plate. This weight also makes it heavy to pick up and put down
 * Much larger diameter of the Takach brayer
+* My results were not acceptable until I started using this brayer, but according to the Internet it *should* be possible to get nice results with Speedball (didn't work for me)
 
 We used the 8-inch, 35 Durometer model
 
@@ -88,6 +91,7 @@ layer of ink is essential to producing good results
 in a single pass. Apparently some printers make many passes using the Speedball
 brayer to overcome this issue, but we saved a lot of time by using a wider
 brayer
+* We never really got acceptable results with the Speedball brayer, but with more time it might have been possible
 
 ### Charbonnel Etching Ink
 
