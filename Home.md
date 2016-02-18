@@ -53,12 +53,12 @@ to be printed, photopolymer plate (Boxcar's
 photopolymer sticks to the press's plate using adhesive), and the press's plate
 at the top of the stack
 
-1. **Base:** 3/4 inch acrylic, could be any hard material, should be at least
+1. **Base:** 1/2 inch acrylic, could be any hard material, should be at least
     X inches long, but specific length is not critical
 2. **Media:** Paper stock, envelopes, etc.
 3. **Photopolymer Plate:** Design to be printed with adhesive backing, sticks to
     press plate
-4. **Press Plate:** 1/2 inch acrylic, should be large enough to have space for
+4. **Press Plate:** 3/8 inch acrylic, should be large enough to have space for
     alignment pegs (see next section), but can be any size. Big plates require
     more cranking to print, so keep them reasonably sized
 
