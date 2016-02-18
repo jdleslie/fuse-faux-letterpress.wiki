@@ -1,4 +1,6 @@
-# Trimming
+# Trimming Techniques
+
+You always want to trim your finished piece to size, so you can dent the paper's edge while printing (and also punch holes for registration alignment!). This means there will always be waste, but with planning it can be kept to a minimum.
 
 If your design does not have borders or other long straight lines parallel to the edge of the piece then batch cutting at the print shop with a big paper cutter is maximally efficient. You generally pay per cut for an entire stack of sheets. Tearout can be minimized by adding cardboard to the top and bottom of the stack.
 
@@ -15,9 +17,12 @@ With deep impression, results are poor when printing both sides of a single piec
 * **Glue stick, White glue:** Paper curls, non-uniform adhesion, can probably be made to work
 * **Rubber cement:** Messy, bleeding problems, would probably work for a few pieces
 * **[Sookwang Scor-Tape](http://www.ebay.com/itm/Sookwang-Scor-Tape-Roll-5-x-27-yards-Double-sided-Adhesive-Tape-/151338590111?hash=item233c7b9f9f:g:ElUAAOSwFTRTqxxz):** Amazing stuff, but it makes a mess of your rotary trimmer if your finished piece is not precisely the correct size. Hard to align successfully, but great for one-off lamination
+* **Dry Mounting:** Works OK, but it's not doable without equipment
+* **[3M Spray Adhesive, #90](http://www.amazon.com/3M-90-24-Spray-Adhesive-17-6-Ounce/dp/B0002BBV2S):** This is nasty stuff that hangs in the air, so be sure to wear a respirator if you use it. It does work nicely (also works well for adhering Formica countertops to MDF and automotive upholstery to the inside of your car, so it is probably overkill for paper). 3M used to make an adhesive for mounting photographs that can sometimes be found online. I've not tried it
 * **[3M Positional Mounting Adhesive, #568](http://www.amazon.com/3M-568-Positionable-Mounting-Adhesive/dp/B000JGQM1Q/):** Intended as an alternative to dry-mounting photographs, works brilliantly with a heavy letterpress brayer. Fast and relatively clean to produce with a rotary cutter and some heavy-handed application of the brayer. Not inexpensive
+* Read what people who might know what they are doing [have to say](http://www.briarpress.org/29625)
 
-## More on Pressure Adhesive
+## Adventures with Pressure Adhesive
 
 ## Theory
 
@@ -61,7 +66,3 @@ You might also use the press instead of the brayer, but this takes longer and it
 2. Trim inner piece (with release paper) to size, leaving release paper on back
 3. Remove release paper and apply to outer (larger) piece, cover and brayer the combined piece
 4. Trim outer piece to size. You can use the inner piece to align your final cut.
-
-## &c.
-
-You can use the press instead of a brayer. It works, but I found it slower
