@@ -53,14 +53,15 @@ to be printed, photopolymer plate (Boxcar's
 photopolymer sticks to the press's plate using adhesive), and the press's plate
 at the top of the stack
 
-1. **Base:** 1/2 inch acrylic, could be any hard material, should be at least
-    X inches long, but specific length is not critical
+1. **Base:** 1/2 inch acrylic, could be any hard material, should be long enough that it does not fall out of the rollers. I've had success with a 32 inch base, but something shorter would work. MDF would be a suitable lower cost alternative
 2. **Media:** Paper stock, envelopes, etc.
 3. **Photopolymer Plate:** Design to be printed with adhesive backing, sticks to
     press plate
 4. **Press Plate:** 3/8 inch acrylic, should be large enough to have space for
     alignment pegs (see next section), but can be any size. Big plates require
-    more cranking to print, so keep them reasonably sized
+    more cranking to print, so keep them reasonably sized. It's best to use
+    acrylic for the press/top plate so you can see your photopolymer and paper
+    through the top plate when setting up alignment
 
 This "sandwich" is compressed by the press as the operator cranks the handle.
 As long as the print media yields before the base, photopolymer, and plate, then
