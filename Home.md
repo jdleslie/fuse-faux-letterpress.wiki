@@ -64,7 +64,7 @@ at the top of the stack
     more cranking to print, so keep them reasonably sized. It's best to use
     acrylic for the press/top plate so you can see your photopolymer and paper
     through the top plate when setting up alignment. I've had success with the 
-    top/press plate on the [Materials and Equipment] page
+    top/press plate on the [[Materials and Equipment]] page
 
 This "sandwich" is compressed by the press as the operator cranks the handle.
 As long as the print media yields before the base, photopolymer, and plate, then
