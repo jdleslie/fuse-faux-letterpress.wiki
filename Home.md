@@ -7,7 +7,7 @@ Making stuff is a (often impractical) predilection we share
 ## Time
 
 > "That is such a bad idea, you shouldn't even consider it"
-> -Colleague at work, on the subject of DIY invites
+> -Colleague at work, on the subject of DIY wedding invitations
 
 Printing our own invites took a lot of time. Once we had our process debugged
 and materials in hand, it took three complete days of flat-out production to
@@ -92,23 +92,23 @@ Costs are circa April 2015
 One key requirement is to reproducibly position both media and the printing
 plate on the base.
 
-1. Allows multiple colors to be printed on a single page with multiple printing
-    passes through the press. Same technique can be used for designs that
-    cannot be inked in a single pass (e.g. due to undersized brayer, bad design,
-    etc.)
+1. Allows multiple colors to be printed on a single page with multiple passes.
+    Same technique can be used for designs that
+    cannot be inked in a single pass (e.g. due to undersized brayer, damaged plates, etc.)
 2. Makes it easier to cut printed media to size, e.g. if several cards are
     printed on a single page of parent stock then it is easy to cut them to
     size after printing if each card is in the same position on the printed page
     of parent stock
 
-We use short pegs made of 1/4 inch Delrin rod to align holes punched in the media
+We use short pegs made of 1/4 inch Delrin rod stock to align holes punched in the media
 to the base, and to align the press plate with the base. The press plate must be
 larger than the printed media for this to work, which limits the height of media
 to about 11 inches (Fuse press is slightly more than 12 inches wide).
 
 Note in above photo the media alignment pegs are not in use as media is a small
-card held by Henry Gage "pins" (really stickers). The stickers are not as
-foolproof as the pegs, but can be used for small cards and envelopes.
+card held by Henry Gage "pins" (really pieces of plastic with adhesive foam backing). The "pins" are not as
+foolproof as the pegs, but can be used for small cards and envelopes that are hand trimmed to final size based on
+the printed design.
 
 ## Set up plates for printing
 ![Cut out photopolymer](http://jdleslie.smugmug.com/Projects/Letterpress-with-Fiskars-Fuse/i-Wn8QPK9/0/L/IMG_2791-L.jpg)
@@ -140,7 +140,7 @@ the afternoon on the same day.
 oversize for our needs. We printed 100 invitations plus lots of misprints with
 only a few ounces of ink
 * We mixed ink and rolled the brayer on a piece of glass about 12 x 24 inches
-(originally the top of plant stand). Brayer technique is hard to describe, but
+(originally the top of plant stand). We call this piece of glass the "palette". Brayer technique is hard to describe, but
 basically the goal is to have a uniform and very thin layer of ink on the
 rubber surface of the brayer that adheres to just the top of the photopolymer
 plate
@@ -149,7 +149,7 @@ plate
     will also be a mess)
     * Too little ink and the print will be semi-transparent. This is undesirable
     in the case of black, but kind of attractive with colors
-* Be sure ink is "wet" enough that it drips from ink knife
+* Be sure ink is "wet" enough that it drips from ink knife. Dig deeper in the tub if your ink is not viscous enough (or play games thinning it with linseed oil, which is a risky endeavor)
 
 ## Brayer Technique
 It is much easier to apply ink to the plate using the Takach brayer compared to
@@ -157,10 +157,10 @@ the art-school standard Speedball.
 
 * We got sharper results by running the brayer over the photopolymer only once
 per print, with fresh ink applied for each pass through the press.
-* Be sure to roll the brayer up and down and also left to right. Uniform
+* Be sure to roll the brayer up and down and also left to right when picking up ink from the palette. Uniform
 distribution is key
 * Twisting the brayer as it rolles also helps with sticky ink
-* Often helpful to "roll out" the brayer after spreading fresh ink, and then
+* Often helpful to "roll out" the brayer after spreading fresh ink in the palette, and then
 reloading brayer from glass
 
 ## Workspace
