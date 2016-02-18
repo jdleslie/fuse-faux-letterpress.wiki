@@ -53,15 +53,16 @@ to be printed, photopolymer plate (Boxcar's
 photopolymer sticks to the press's plate using adhesive), and the press's plate
 at the top of the stack
 
-1. **Base:** 1/2 inch acrylic, could be any hard material, should be long enough that it does not fall out of the rollers. I've had success with a 32 inch base, but something shorter would work. MDF would be a suitable lower cost alternative
+1. **Base:** Could be any hard material, should be rigid and long enough that it does not fall out of the rollers. I've had success with a thick acrylic sheet, but something shorter would also work. MDF would be a suitable lower-cost alternative
 2. **Media:** Paper stock, envelopes, etc.
 3. **Photopolymer Plate:** Design to be printed with adhesive backing, sticks to
     press plate
-4. **Press Plate:** 3/8 inch acrylic, should be large enough to have space for
+4. **Press Plate:** Should be large enough to have space for
     alignment pegs (see next section), but can be any size. Big plates require
     more cranking to print, so keep them reasonably sized. It's best to use
     acrylic for the press/top plate so you can see your photopolymer and paper
-    through the top plate when setting up alignment
+    through the top plate when setting up alignment. I've had success with the 
+    top/press plate in the table below
 
 This "sandwich" is compressed by the press as the operator cranks the handle.
 As long as the print media yields before the base, photopolymer, and plate, then
@@ -71,6 +72,17 @@ page" style printing.
 If ink is applied to the photopolymer, then the ink will transfer to the media
 when the plate passes through the press, creating a pleasing faux letterpress
 result.
+
+| Length | Width | Thickness | Material | Source | Purpose |
+|-----------|---------|---------------|------------|------------|----|
+| 32" | 12" | 1/2" | acrylic (clear) | TAP Plastics ($54.67) | Base plate, could be made shorter, but too long is better than too short |
+| 14" | 12" | 3/8" | acrylic (clear) | TAP Plastics ($18.08 each) | Top plate (made two of them, which did not end up saving time as I'd hoped, as printing takes lots of time but setup comparatively less) |
+| 4" | 12" | 1/4" | acrylic (clear) | TAP Plastics ($2.90) | Outfeed rest for base plate, affixed with double sided tape |
+| 36" | n/a | 1/4" diameter | Delrin rod | TAP Plastics ($1.80) | Peg stock | 
+| 384mm | 384mm | 1.5mm | Delrin sheet | [Ponoko](http://ponoko.com) ($21.00) | Brayer support for inking (see [brayer-tools.svg](https://github.com/jdleslie/fuse-faux-letterpress/blob/master/brayer-tools.svg)) |
+| 24" | 12" | 1/4" | plate glass | Salvaged from a neighbor's plant stand on trash day | Brayer palette (mixing ink, inking plate, etc.)  | 
+
+Costs are circa April 2015
 
 ## Alignment
 ![Base with media and plate](http://jdleslie.smugmug.com/Projects/Letterpress-with-Fiskars-Fuse/i-vGwtjgx/0/L/2015-04-05%2017.29.04-L.jpg)
