@@ -1,4 +1,14 @@
-With deep impression, results are poor when printing both sides of a single piece of paper. Thus we ended up laminating sheets to produce letterpresses wedding programs. There are lots of ways to do this for one-offs, but hard to scale to wedding quantities.
+# Trimming
+
+If your design does not have borders or other long straight lines parallel to the edge of the piece then batch cutting at the print shop with a big paper cutter is maximally efficient. You generally pay per cut for an entire stack of sheets. Tearout can be minimized by adding cardboard to the top and bottom of the stack.
+
+That said, we put borders on most of our wedding stationery and ended up trimming each piece by hand with a rotary paper trimmer. This reduces waste (cut your pieces slightly out of square if needed!) and makes each piece unique. We aligned each piece by sighting the printed border through the transparent "clamp strip" on our Rotatrim cutter: When the border disappears under the strip along the entire edge of the piece you know you have a very straight line (assuming your clamp strip is parallel to the cutting edge). 
+
+It sounds tedious, but trimming the pieces is fast and fairly fun compared to fussing with the brayer and running tall stacks of paper through the press for hours at a time.
+
+# Laminating more than one piece of paper
+
+With deep impression, results are poor when printing both sides of a single piece of paper. Thus we ended up laminating sheets to produce letterpresses wedding programs with printing on both sides of the "booklet". There are lots of ways to do this for one-offs, but scaling up for wedding quantities requires planning.
 
 ## Methods
 
@@ -39,7 +49,7 @@ You might also use the press instead of the brayer, but this takes longer and it
 12. Trim back/final piece to size
 13. Remove any stray adhesive that squeezed out by rolling it into a ball with your fingers. The squeegee and craft knife are also useful for salvaging any poorly aligned pieces...
 
-## Trimming
+## Final trim for laminated pieces
 
 ### Single edge
 1. If the two pieces to be laminated will be finished with a single edge (e.g. a double thickness business card) then you want to leave extra material around the two pieces to be laminated (you will cut out the final piece once the lamination is complete). 
