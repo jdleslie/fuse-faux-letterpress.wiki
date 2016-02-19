@@ -121,7 +121,7 @@ still a useful approach to keep things square and parallel
 
 ## Inking
 ![pre-ink](http://jdleslie.smugmug.com/photos/i-NZBhqJ6/0/M/i-NZBhqJ6-M.jpg)
-![post-ink](http://jdleslie.smugmug.com/photos/i-tKgpDpS/0/M/i-tKgpDpS-M.jpg)
+![post-ink](http://jdleslie.smugmug.com/photos/i-pjszdH6/0/M/i-pjszdH6-M.jpg)
 
 We printed two colors, a rust-colored orange (mixture of Orange and Black) and
 black.
