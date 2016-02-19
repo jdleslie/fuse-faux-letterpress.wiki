@@ -114,12 +114,15 @@ job, but a box cutter against an HDPE cutting board also works.
     scored
 * Take your time to ensure there are no burrs along the cut edges, as burrs
     will pick up ink from the brayer and spoil your prints
-* Helps to punch a computer printout of the plate, and lay pieces of
+* Helps to hole-punch a computer printout of the plate, and lay pieces of
 photopolymer atop the printout. Beware that this does not work particularly
 well if your letterpress media is a different size than the printer paper, but
 still a useful approach to keep things square and parallel
 
 ## Inking
+![pre-ink](http://jdleslie.smugmug.com/photos/i-NZBhqJ6/0/M/i-NZBhqJ6-M.jpg)
+![post-ink](http://jdleslie.smugmug.com/photos/i-tKgpDpS/0/M/i-tKgpDpS-M.jpg)
+
 We printed two colors, a rust-colored orange (mixture of Orange and Black) and
 black.
 
@@ -151,6 +154,33 @@ distribution is key
 * Twisting the brayer as it rolles also helps with sticky ink
 * Often helpful to "roll out" the brayer after spreading fresh ink in the palette, and then
 reloading brayer from glass
+
+## Handling work in process
+
+* Oil based ink dries fast. We had no issues stacking pieces as soon as they came off the press with no need to hang separate sheets separately.
+* Be sure to leave extra material around the finished piece so you can handle paper with dirty hands. Cut the final piece to size as the final step in the production process.
+
+## Cleanup
+
+We wiped everything down with mineral spirits using clean rags. It's important to be thorough (several cleanings required)-- brayer, palette, photopolymer (not great for the material, but most of my designs are single-use, so not a big deal), etc.
+
+Easier to wipe up dry ink from palette by squirting some linseed oil on it .and wiping it up with paper towels as a first pass. Save the mineral spirits for the end. Beware that a glass palette can look clean but actually still have ink on it-- be sure to wipe from every direction!
+
+Mineral spirits are not great for your hands, so you may want to wear gloves.
+
+## Troubleshooting
+
+* **Depth and uniformity of impression:** 
+   * Layers of Scotch tape are very thin and helpful to adjust under-impressed areas. You can apply it to either the top plate (under photopolymer) or on the bottom plate under the paper. Bottom plate is easier (pro tip: too many layers of tape mean something else is wrong with your setup)
+   * To add uniform thickness to the entire printed area add sheets of [polyester paper](http://www.amazon.com/Waterproof-Paper-Laser-Printer-Sheets/dp/B008SGOL7Q) (available at Staples as "waterproof laser printer paper") under sheet to be printed, The non-fibrous "paper" does not compress much, which adds thickness without over-impressing (or impressing through) the printed piece
+   * Add a soft layer of paper (copier paper works OK) below the printed piece for some additional impression. This is risky as impression can show through the other side if there is too much cushion under the piece
+   * Is top plate tilting during feed process? This is usually not a problem if inking is correct, but brayer strips can help limit movement
+
+* **Ink running up the sides of the impression:** 
+    * Is ink too thick on brayer? Roll it out on a blank piece of paper to strip excess ink. If you can't get it thin enough it might be time for a more sturdy brayer that allows you to apply more pressure when rolling out the ink on the palette 
+    * Too much pressure on brayer? If ink is on sides of plate there is too much pressure on the brayer (or your ink is far too viscous). Consider using brayer support strips if weight of brayer is too much by itself
+    * Is paper flat on bottom plate, or curled?
+    *  Are you using letterpress ink? Etching ink is not the same thing...
 
 ## Workspace
 ![Garage print shop](http://jdleslie.smugmug.com/Projects/Letterpress-with-Fiskars-Fuse/i-b5nHsTx/0/L/2015-04-18%2014.34.18-L.jpg)
