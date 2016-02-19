@@ -120,8 +120,7 @@ well if your letterpress media is a different size than the printer paper, but
 still a useful approach to keep things square and parallel
 
 ## Inking
-![pre-ink](http://jdleslie.smugmug.com/photos/i-NZBhqJ6/0/M/i-NZBhqJ6-M.jpg)
-![post-ink](http://jdleslie.smugmug.com/photos/i-pjszdH6/0/S/i-pjszdH6-S.jpg)
+![pre-ink](http://jdleslie.smugmug.com/photos/i-NZBhqJ6/0/M/i-NZBhqJ6-M.jpg) ![post-ink](http://jdleslie.smugmug.com/photos/i-pjszdH6/0/S/i-pjszdH6-S.jpg)
 
 We printed two colors, a rust-colored orange (mixture of Orange and Black) and
 black.
