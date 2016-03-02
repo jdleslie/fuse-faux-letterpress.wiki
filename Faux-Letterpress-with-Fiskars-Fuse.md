@@ -1,0 +1,1 @@
+Project notes have moved to the [Home](Home) page
