@@ -37,7 +37,7 @@ We read a lot about DIY Letterpress printing:
 * [Relief Printing with Fiskars Fuse](http://www.youtube.com/watch?v=Nuf5cGcNyyY)
     video shows the base plate setup we used, which appears easy-to-construct
     and robust
-* This could be a historical project, as Fiskars [subsequently discontinued the Fuse Creativity System][fuse_discontinued], though as of March 2016 Amazon still has them in stock
+* This could be a historical project, as Fiskars [subsequently discontinued the Fuse Creativity System][fuse_discontinued], though as of March 2016 Amazon still has them in stock (looks like Fiskars removed the post where they announced the retirement, which was full of unhappy comments...)
 
 ## Real letterpress printing?
 I also learned that the letterpress community is hostile to any dilution of the
